@@ -1,1 +1,0 @@
-1. compréhension du sujet
